@@ -140,7 +140,7 @@ export default function ContactCTA() {
                   <p className="text-sm text-white/50">Email Me</p>
 
                   <p className="mt-2 text-lg font-medium text-white">
-                    yourname@email.com
+                    shahriarhossen550@gmail.com
                   </p>
                 </div>
               </Reveal>
